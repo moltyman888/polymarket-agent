@@ -1,0 +1,9 @@
+// Vercel Cron Job Configuration
+{
+  "crons": [
+    {
+      "path": "/api/trade",
+      "schedule": "*/10 * * * *"
+    }
+  ]
+}
