@@ -1,4 +1,3 @@
-// Vercel Cron Job Configuration
 {
   "crons": [
     {
