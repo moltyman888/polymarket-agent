@@ -1,0 +1,21 @@
+{
+  "polymarket": {
+    "api_base": "https://api.polymarket.com",
+    "api_key": "POLYMARKET_API_KEY"
+  },
+  "minimax": {
+    "api_key": "MINIMAX_API_KEY",
+    "model": "abab6.5s-chat",
+    "max_tokens": 1024
+  },
+  "trading": {
+    "min_mispricing": 8,
+    "max_bankroll_pct": 6,
+    "kelly_fraction": 0.25,
+    "min_trade": 1,
+    "max_trade": 100
+  },
+  "schedule": {
+    "scan_interval_minutes": 10
+  }
+}

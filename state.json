@@ -1,0 +1,9 @@
+{
+  "balance": 50,
+  "trades": [],
+  "startedAt": "2026-02-11T00:15:21.548Z",
+  "totalProfitLoss": 0,
+  "apiCosts": 0,
+  "alive": true,
+  "lastError": "Failed to fetch markets: 404"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "polymarket-agent",
+  "version": "1.0.0",
+  "description": "Autonomous trading agent for Polymarket",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scan": "node scanner.js",
+    "trade": "node trader.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
